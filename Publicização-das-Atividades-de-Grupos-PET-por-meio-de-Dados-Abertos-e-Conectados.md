@@ -1,1 +1,4 @@
-O projeto iniciou no ano de 2021. O ex-petiano, Nicolas Abril, deu o pontapé inicial criando uma primeira versão da ontologia para representar atividades de grupos PETs. 
+O projeto iniciou no ano de 2021. O ex-petiano, Nicolas Abril, deu o pontapé inicial criando uma primeira versão da ontologia para representar atividades de grupos PETs. Foi utilizado o Protégé para edição de ontologias e as queiries foram realizadas no próprio editor com a linguagem SPARQL.
+
+O relatório pode ser visto no ramo principal do Git (ou clique [aqui](https://github.com/peteco-utfpr/dados-abertos-conectados/blob/main/relatorio.pdf)).
+A ontologia pode ser vista no ramo principal do Git (ou clique [aqui](https://github.com/peteco-utfpr/dados-abertos-conectados/blob/main/ontologia-atividades-pet.owl)
